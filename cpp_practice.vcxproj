@@ -124,12 +124,16 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="BestAlbum.cpp" />
+    <ClCompile Include="CircularQueue.cpp" />
     <ClCompile Include="cpp_practice.cpp" />
+    <ClCompile Include="DFS&amp;BFS.cpp" />
+    <ClCompile Include="DFSandBFS.cpp" />
+    <ClCompile Include="Hanoi.cpp" />
     <ClCompile Include="LinkedList.cpp" />
     <ClCompile Include="Phonebook.cpp" />
-  </ItemGroup>
-  <ItemGroup>
-    <Text Include="Memory.txt" />
+    <ClCompile Include="RaindropTraping.cpp" />
+    <ClCompile Include="SearchingBST.cpp" />
+    <ClCompile Include="Traversal.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
