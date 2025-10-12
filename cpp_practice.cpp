@@ -1,62 +1,53 @@
-﻿#define _CRT_SECURE_NO_WARNINGS
-#include <iostream>
-#include <queue>
-#include <algorithm>
-using namespace std;
-int N, M;
-int map[26][26];
-bool visited[26][26];
-
-
-int nx, ny;
-int dx[4] = { 0, 0, 1, -1 };
-int dy[4] = { 1, -1, 0, 0 };
-int result = 0;
-
-vector<int> cntVec;
-vector<int> sortedVec;
-
-int dfs(int nArray, int nColumn) {
-    visited[nArray][nColumn] = true;
-    int cnt = 1;
-
-    for (int i = 0; i < 4; i++) {
-        nx = nArray + dx[i];
-        ny = nColumn + dy[i];
-        if (nx >= 0 && ny >= 0 && nx < N && ny < N && !visited[nx][ny] && map[nx][ny] == 1) {
-            cnt += dfs(nx, ny);
-        }
-    }
-    return cnt;
-}
-
-int main() { // 맵에 정보입력, 함수 호출
-
-    freopen("input.txt", "r", stdin);
-    int a;
-    cin >> N;
-
-    // 입력 처리 (붙어서 입력되는 경우)
-    for (int i = 0; i < N; i++) {
-        string line;
-        cin >> line;
-        for (int j = 0; j < N; j++) {
-            map[i][j] = line[j] - '0';
-        }
-    }
-
-    for (int i = 0; i < N; i++) {
-        for (int j = 0; j < N; j++) {
-            if (!visited[i][j] && map[i][j] == 1) {
-                result = dfs(i, j);
-                cntVec.push_back(result);
-                result = 0;
-            }
-        }
-    }
-    sort(cntVec.begin(), cntVec.end());  // 오름차순 정렬
-
-    for (int i = 0; i < cntVec.size(); i++) {
-        cout << cntVec[i] << endl;
-    }
-}
+﻿//#define _CRT_SECURE_NO_WARNINGS 
+//#include <iostream>
+//#include <cstring> 
+//#include <queue> 
+//#include <string>
+//#include <vector>
+//
+//using namespace std;
+//
+//int F, S, G, U, D;
+//int visited[1000001];
+//int cnt = 0;
+//
+//
+//void bfs(int nStart) {
+//	queue<int> q;
+//	q.push(nStart);
+//	visited[nStart] = 1;
+//	int nFront;
+//	while (!q.empty()) {
+//		nFront = q.front();
+//		q.pop();	
+//
+//		int nUp = nFront + U;
+//		int nDown = nFront - D;
+//
+//		if ((nFront ==  G)) {
+//			cout << visited[nFront] - 1 << endl;
+//			return;
+//		}
+//
+//		if (nUp <= F && (visited[nUp] == 0)) {
+//			q.push(nUp);
+//			visited[nUp] = visited[nFront] + 1;
+//		}
+//
+//		if (nDown >= 1 && (visited[nDown] == 0)) {
+//			q.push(nDown);
+//			visited[nDown] = visited[nFront] + 1;
+//		}
+//	}
+//	cout << "use the stairs" << endl;
+//}
+//
+//
+//int main()
+//{
+//	freopen("input.txt", "r", stdin);
+//
+//	cin >> F >> S >> G >> U >> D;
+//	bfs(S);
+//	return 0L;
+//}

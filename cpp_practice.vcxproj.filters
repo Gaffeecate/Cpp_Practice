@@ -42,10 +42,25 @@
     <ClCompile Include="RaindropTraping.cpp">
       <Filter>소스 파일</Filter>
     </ClCompile>
-    <ClCompile Include="DFSandBFS.cpp">
+    <ClCompile Include="DFS&amp;BFS.cpp">
       <Filter>소스 파일</Filter>
     </ClCompile>
-    <ClCompile Include="DFS&amp;BFS.cpp">
+    <ClCompile Include="AddressNumber.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="OrganicCabbage.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="SearchingParentsNode.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="촌수구하기.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="Iceberg.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="이진변환.cpp">
       <Filter>소스 파일</Filter>
     </ClCompile>
   </ItemGroup>

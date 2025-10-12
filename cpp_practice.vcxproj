@@ -123,17 +123,22 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="AddressNumber.cpp" />
     <ClCompile Include="BestAlbum.cpp" />
     <ClCompile Include="CircularQueue.cpp" />
     <ClCompile Include="cpp_practice.cpp" />
     <ClCompile Include="DFS&amp;BFS.cpp" />
-    <ClCompile Include="DFSandBFS.cpp" />
     <ClCompile Include="Hanoi.cpp" />
+    <ClCompile Include="Iceberg.cpp" />
     <ClCompile Include="LinkedList.cpp" />
+    <ClCompile Include="OrganicCabbage.cpp" />
     <ClCompile Include="Phonebook.cpp" />
     <ClCompile Include="RaindropTraping.cpp" />
     <ClCompile Include="SearchingBST.cpp" />
+    <ClCompile Include="SearchingParentsNode.cpp" />
     <ClCompile Include="Traversal.cpp" />
+    <ClCompile Include="이진변환.cpp" />
+    <ClCompile Include="촌수구하기.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
